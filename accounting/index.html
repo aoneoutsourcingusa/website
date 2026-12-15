@@ -10,12 +10,4 @@ const cards=[...document.querySelectorAll('article')],q=document.querySelector('
 function filterCards(){let n=0;cards.forEach((e,i)=>{e.hidden=!(e.textContent.toLowerCase().includes(q.value.trim().toLowerCase())&&(!f.value||(f.value==='First five'?i<5:e.dataset.type===f.value)));if(!e.hidden)n++});document.querySelector('#count').textContent=n+' of 18'}
 q.oninput=f.onchange=filterCards;
 async function copyCode(b){let c=b.previousElementSibling;try{await navigator.clipboard.writeText(c.textContent);b.textContent='Copied'}catch{let r=document.createRange();r.selectNodeContents(c);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selected · press Ctrl/Cmd + C'}}
-<div id="header"></div>
-
-<script>
-fetch('/website/header.html')
-.then(response => response.text())
-.then(data => {
-  document.getElementById('header').innerHTML = data;
-});
 </script></main></html>
