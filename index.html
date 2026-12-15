@@ -20,7 +20,7 @@ el('reset').onclick=()=>{for(const id of ['q','service','kind'])el(id).value='';
 document.querySelector('a[href="#edit1"]').onclick=()=>el('reset').onclick();
 async function copyHTML(btn){const code=btn.previousElementSibling;
 try{await navigator.clipboard.writeText(code.textContent);btn.textContent='Copied'}catch{const range=document.createRange();range.selectNodeContents(code);window.getSelection().removeAllRanges();window.getSelection().addRange(range);btn.textContent='Selected · press Ctrl/Cmd + C'}}
-</script></body></html>
+</script></body>
 
 <header class="header">
   <a href="/" class="logo">AONE</a>
@@ -107,4 +107,6 @@ try{await navigator.clipboard.writeText(code.textContent);btn.textContent='Copie
   .nav {flex-wrap:wrap;gap:15px;}
 }
 </style>
+
+</html>
 
