@@ -11,15 +11,6 @@
 <details class="notes" open><summary>How to implement and measure the changes</summary><p>Start with URL corrections, then prioritize context and US impressions. Search for a source slug to see all edits for one page. On pages with multiple suggestions, check the finished paragraph or list for readability. Skip a suggestion if an equivalent nearby link already exists in the current CMS. Avoid placing links inside accordion controls or other links.</p><p>After publishing, open each link on desktop and mobile and verify the US destination. Record the date. Compare the next 28 complete days against the preceding 28 days in Search Console using the exact destination URL, United States and Web. Measure internal clicks separately in analytics using the source and destination URLs.</p></details>
 <details class="notes"><summary>Evidence and scope</summary><p>Data source &nbsp; <b style="overflow-wrap:anywhere">https___www.aoneoutsourcing.com_-Performance-on-Search-2026-12-14.xlsx</b>, Pages and Filters tabs. The export uses relative periods. December 14 is the file date. Average position is an aggregate across searches. A dash means the prior period had no impressions.</p><p>Search Console supplied page performance. Public page reviews supplied the headings, anchor text and link checks. The live Search Console Links report was unavailable. This targeted review focuses on US body content and excludes Ireland, navigation and footer links. An unlinked phrase can appear on a page that already links in its menu. New sentences are editorial suggestions. The two URL updates and the existing tax link rewrite do not add new anchor elements.</p><p>Four articles could not be verified in this review and were excluded from the edits.</p><ul><li><a target="_blank" rel="noopener" href="https://www.aoneoutsourcing.com/blog/virtual-bookkeeping/">/blog/virtual-bookkeeping/</a></li><li><a target="_blank" rel="noopener" href="https://www.aoneoutsourcing.com/blog/what-is-accounts-payable/">/blog/what-is-accounts-payable/</a></li><li><a target="_blank" rel="noopener" href="https://www.aoneoutsourcing.com/blog/what-are-accounts-receivable/">/blog/what-are-accounts-receivable/</a></li><li><a target="_blank" rel="noopener" href="https://www.aoneoutsourcing.com/blog/form-1065/">/blog/form-1065/</a></li></ul></details></main>
 <script>
-<div id="header"></div>
-
-<script>
-fetch('/website/header.html')
-.then(response => response.text())
-.then(data => {
-  document.getElementById('header').innerHTML = data;
-});
-</script>
 const el=id=>document.getElementById(id),cards=Array.from(document.querySelectorAll('article'));
 function refresh(){let n=0;const term=el('q').value.toLowerCase().trim(),t=el('service').value,k=el('kind').value;
 cards.forEach((c,i)=>{c.hidden=!((!t||t===c.dataset.target)&&(!k||(k==='First ten'?i<10:k===c.dataset.kind))&&c.textContent.toLowerCase().includes(term));if(!c.hidden)n++});
